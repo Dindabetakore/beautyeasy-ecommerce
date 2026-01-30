@@ -1,0 +1,255 @@
+@import url('https://fonts.googleapis.com/css?family=Source Sans Pro');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Source Sans Pro', sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+a {
+    text-decoration: none;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px 7%;
+}
+
+.logo {
+    width: 180px;
+    height: auto;
+}
+
+nav ul li {
+    list-style-type: none;
+    display: inline-block;
+    padding: 0 15px;
+    font-size: 16px;
+}
+
+nav ul li img {
+    height: 50px;
+    width: 50px;
+    object-fit: cover;
+    border-radius: 9999px;
+}
+
+nav ul li a {
+    transition: all 0.3s ease 0s;
+    color: black;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+.easy-access {
+    padding: 30px 7%;
+    font-size: 64px;
+    width: 750px;
+    color: #fff;
+    font-weight: bold;
+}
+
+.btn-shop-now {
+    display: inline-block;
+    outline: 0;
+    cursor: pointer;
+    text-align: center;
+    border: 0;
+    padding: 7px 16px;
+    min-height: 36px;
+    min-width: 36px;
+    color: #ffffff;
+    background: #F4BFBF;
+    border-radius: 8px;
+    font-weight: 500;
+    font-size: 14px;
+    box-shadow: rgba(0, 0, 0, 0.05) 0px 1px 0px 0px, rgba(0, 0, 0, 0.2) 0px -1px 0px 0px inset;
+    font-weight: bold;
+}
+
+.btn-shop-now:hover {
+    background: #f5b2b2;
+}
+
+.recommended-product {
+    margin: 30px 7% 30px 7%;
+    text-align: left;
+    font-size: 36px;
+    font-weight: bold;
+}
+
+.catalogue {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.product {
+    width: 292;
+    font-size: 24px;
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.btn-add-to-cart {
+    outline: 0;
+    text-align: center;
+    cursor: pointer;
+    padding: 0px 16px;
+    border-radius: 4px;
+    min-width: 80px;
+    height: 32px;
+    background-color: rgb(255, 255, 255);
+    color: rgb(50, 49, 48);
+    font-size: 14px;
+    font-weight: 400;
+    box-sizing: border-box;
+    border: 1px solid rgb(138, 136, 134);
+    font-size: 20px;
+    width: 292px;
+}
+
+.btn-add-to-cart:hover {
+    background-color: rgb(243, 242, 241);
+    color: rgb(32, 31, 30);
+}
+
+.footer {
+    background-color: #f8e8d8;
+    margin-top: 200px;
+    padding: 40px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.footer-logo {
+    flex: 1;
+    min-width: 200px;
+}
+
+.footer-logo img {
+    max-width: 100%;
+}
+
+.footer-subscribe {
+    flex: 1;
+    min-width: 200px;
+}
+
+.footer-subscribe h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.footer-subscribe input[type="email"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.footer-subscribe button {
+    width: 100%;
+    padding: 10px;
+    background-color: #f8b8c8;
+    border: none;
+    border-radius: 4px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.footer-section {
+    flex: 1;
+    min-width: 150px;
+    margin: 10px 0;
+}
+
+.footer-section h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section ul li {
+    margin-bottom: 8px;
+}
+
+.footer-section ul li a {
+    color: #333;
+}
+
+.footer-section ul li a:hover {
+    text-decoration: underline;
+}
+
+.footer-social {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    width: 100%;
+}
+
+.footer-social a {
+    margin: 0 10px;
+}
+
+.footer-social img {
+    width: 36px;
+    height: 36px;
+}
+
+.view-more {
+    display: flex;
+    justify-content: center;
+}
+
+.details-btn {
+    outline: 0;
+    text-align: center;
+    cursor: pointer;
+    padding: 0px 16px;
+    border-radius: 4px;
+    min-width: 80px;
+    height: 32px;
+    background-color: #ff9bad;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 400;
+    box-sizing: border-box;
+    border: 1px solid rgb(138, 136, 134);
+    font-size: 20px;
+    width: 292px;
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+    margin-top: 12px;
+}
+
+.details-btn:hover {
+    background-color: #e88a9d; 
+    color: rgb(32, 31, 30); 
+    border-color: rgb(138, 136, 134); 
+}
+
+.product-image {
+    border: 1px solid #dadada;
+    border-radius: 4px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1), 0 4px 18px rgba(0, 0, 0, 0.1);
+}

@@ -1,0 +1,177 @@
+@import url('https://fonts.googleapis.com/css2?family=Heebo:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    background-image: url(https://wallpapergod.com/images/hd/roblox-1920X1080-wallpaper-e5o3rq8aiudhydd6.jpeg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    min-width: 100vw;
+}
+
+a {
+    text-decoration: none;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px 10%;
+}
+
+.logo {
+    width: 18vw;
+    height: auto;
+}
+
+.login-container {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+}
+
+nav ul li {
+    list-style-type: none;
+    display: inline-block;
+    padding: 0 15px;
+    font-size: 16px;
+}
+
+nav ul li a {
+    transition: all 0.3s ease 0s;
+    color: white;
+}
+
+nav ul li a:hover {
+    color: #0088a9;
+}
+
+nav ul .active a {
+    color: #0088a9;
+}
+
+.login-box {
+    background: white;
+    align-self: center;
+    padding: 50px 40px 30px 40px;
+    /* margin-top: 70px; */
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    width: 400px;
+}
+
+.login-form h2 {
+    text-align: center;
+    color: #5c728a;
+    margin-bottom: 30px;
+}
+
+.login-form input {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    margin-bottom: 15px;
+    background-color: #edf1f5b3;
+}
+
+.login-form input:focus {
+    outline: none;
+    border: none;
+}
+
+button {
+    width: 100%;
+    margin-top: 10px;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    background-color: #3db4f2;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    outline: none;
+}
+
+button:hover {
+    background-color: #2aa2e2;
+}
+
+.login-form .forgot {
+    margin: 10px;
+}
+
+.login-form .forgot a {
+    color: #9299a1;
+}
+
+.login-form .forgot a:hover {
+    color: #3db4f2;
+    transition: all 0.3s ease 0s;
+}
+
+.login-form p {
+    text-align: center;
+    font-size: 13px;
+    margin-top: 50px;
+    color: #9299a1;
+}
+
+.login-form .redirect a {
+    color: #9299a1;
+}
+
+.login-form .redirect a:hover {
+    color: #3db4f2;
+}
+
+.captcha-container {
+    display: flex;
+    align-items: center;
+    background-color: #f2f2f2; 
+    border: 1px solid #ddd;
+    padding: 10px;
+    border-radius: 5px; 
+    position: relative;
+}
+
+.captcha-text {
+    font-size: 20px;
+    font-weight: bold;
+    font-family: monospace;
+    letter-spacing: 2px;
+    color: #333;
+    user-select: none; 
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+}
+
+.captcha-refresh {
+    cursor: pointer;
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    padding: 5px;
+    border-radius: 3px;
+    transition: background-color 0.3s;
+}
+
+.captcha-refresh:hover {
+    background-color: #e0e0e0;
+}
